@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Spinach & Tomato Frittata",
+    "ingredients": [
+      "eggs",
+      "spinach",
+      "tomato",
+      "cheese",
+      "salt",
+      "pepper",
+      "olive oil"
+    ],
+    "cuisine": "italian",
+    "difficulty": "easy",
+    "diet": "vegetarian",
+    "time": "20 minutes",
+    "steps": [
+      "Preheat a non-stick pan with a little olive oil.",
+      "Whisk eggs with salt and pepper and a splash of milk if you like.",
+      "Stir in chopped spinach and diced tomato and grated cheese.",
+      "Pour into the pan on medium-low heat and cook until set.",
+      "Finish under a broiler for 1-2 minutes if desired, or fold and serve."
+    ]
+  },
+  {
+    "name": "Tomato & Cheese Omelette",
+    "ingredients": [
+      "eggs",
+      "tomato",
+      "cheese",
+      "salt",
+      "pepper",
+      "butter"
+    ],
+    "cuisine": "french",
+    "difficulty": "easy",
+    "diet": "vegetarian",
+    "time": "10 minutes",
+    "steps": [
+      "Beat eggs with salt and pepper.",
+      "Melt butter in a pan and pour in the eggs.",
+      "When eggs begin to set, add chopped tomato and cheese.",
+      "Fold and serve hot."
+    ]
+  },
+  {
+    "name": "Peanut Butter Banana Toast",
+    "ingredients": [
+      "bread",
+      "peanut butter",
+      "banana",
+      "honey"
+    ],
+    "cuisine": "american",
+    "difficulty": "easy",
+    "diet": "vegetarian",
+    "time": "5 minutes",
+    "steps": [
+      "Toast the bread.",
+      "Spread peanut butter, slice banana on top and drizzle honey."
+    ]
+  },
+  {
+    "name": "Garlic Butter Pasta",
+    "ingredients": [
+      "pasta",
+      "garlic",
+      "butter",
+      "parmesan",
+      "salt",
+      "pepper"
+    ],
+    "cuisine": "italian",
+    "difficulty": "easy",
+    "diet": "none",
+    "time": "15 minutes",
+    "steps": [
+      "Cook pasta until al dente.",
+      "Melt butter and saut\u00e9 garlic briefly.",
+      "Toss pasta with garlic butter and parmesan. Season to taste."
+    ]
+  },
+  {
+    "name": "Chickpea Salad",
+    "ingredients": [
+      "chickpeas",
+      "tomato",
+      "cucumber",
+      "olive oil",
+      "lemon",
+      "salt",
+      "pepper"
+    ],
+    "cuisine": "mediterranean",
+    "difficulty": "easy",
+    "diet": "vegan",
+    "time": "10 minutes",
+    "steps": [
+      "Rinse and drain chickpeas.",
+      "Chop tomato and cucumber and mix with chickpeas.",
+      "Dress with olive oil, lemon, salt and pepper."
+    ]
+  }
+]
